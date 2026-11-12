@@ -1,0 +1,6 @@
+{
+    "provisional_best_model": "Decision Tree",
+    "selection_metric": "Attack F1-score",
+    "validation_file": "Thursday capture files",
+    "test_data_used": false
+}

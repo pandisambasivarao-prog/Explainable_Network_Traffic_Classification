@@ -1,0 +1,14 @@
+{
+    "Model": "Random Forest",
+    "Threshold": 0.2,
+    "Test_Dataset": "Friday",
+    "Total_Records": 703245,
+    "True_Positive": 107166,
+    "False_Positive": 2059,
+    "False_Negative": 181757,
+    "True_Negative": 412263,
+    "Accuracy": 0.7386174092954803,
+    "Attack_Precision": 0.9811490043488212,
+    "Attack_Recall": 0.3709154342160368,
+    "Attack_F1_Score": 0.538322432864161
+}

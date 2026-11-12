@@ -1,0 +1,16 @@
+﻿# Dataset and generated CSV files
+*.csv
+*.zip
+*.crdownload
+
+# Python temporary files
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Secrets and logs
+.env
+.streamlit/secrets.toml
+*.log
+*.tmp
